@@ -1,0 +1,309 @@
+:root {
+            --primary-blue: #2a5298;   /* Main Brand Color */
+            --accent-green: #76b852;   /* Highlight/Secondary Color */
+            --text-dark: #2c3e50;      /* Main Heading Color */
+            --bg-light: #f8f9fa;       /* Background of sections */
+            --white: #ffffff;
+        }
+ 
+        /* --- 2. BASE STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #444;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- 3. NAVIGATION BAR --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* Container for the dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Style the dropdown menu (hidden by default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 220px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.1);
+    z-index: 1001; /* Higher than other elements */
+    border-top: 3px solid var(--accent-green); /* Adds a nice top border */
+    border-radius: 0 0 5px 5px;
+    margin-top: 0px;
+}
+
+/* Individual links inside the dropdown */
+.dropdown-content a {
+    color: #333 !important; /* Forces dark text on white bg */
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    text-align: left;
+    border-bottom: 1px solid #f1f1f1;
+    transition: background 0.3s;
+}
+
+/* Change color on hover */
+.dropdown-content a:hover {
+    background-color: #f9f9f9;
+    color: var(--primary-blue) !important;
+}
+
+/* SHOW THE DROPDOWN ON HOVER */
+.dropdown:hover .dropdown-content {
+    display:  block;
+}
+
+/* Optional: Slight rotation for the caret icon on hover */
+.dropdown:hover .fa-caret-down {
+    transform: rotate(180deg);
+    transition: 0.3s;
+}
+
+        
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            text-decoration: none;
+
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-green);
+        }
+
+        /* --- 4. HERO SECTION --- 
+           Change the background URL below to use your own image. */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            background: var(--accent-green);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: var(--primary-blue);
+            transform: scale(1.05);
+        }
+
+        /* --- 5. SERVICES SECTION --- */
+        .section-padding {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card i {
+            font-size: 40px;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        /* Challenge Section Styles */
+.challenge-section {
+    background-color: #001a33; /* Dark Navy Background */
+    color: #ffffff;
+    padding: 80px 8%;
+}
+
+.challenge-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.challenge-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.challenge-card {
+    background-color: rgba(255, 255, 255, 0.05); /* Semi-transparent dark cards */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 400px;
+    transition: transform 0.3s ease;
+}
+
+.challenge-card:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-5px);
+}
+
+.challenge-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.challenge-card p {
+    font-size: 0.95rem;
+    color: #d1d1d1;
+    line-height: 1.6;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 30px;
+}
+
+.card-footer i {
+    font-size: 2.5rem;
+    color: #3399ff; /* Blue icon color */
+}
+
+.card-footer .number {
+    background-color: #ffffff;
+    color: #001a33;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+        /* --- 6. FOOTER --- */
+        footer {
+            background: #1a1a1a;
+            color: #ccc;
+            padding: 60px 10% 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        
+.footer-col a {
+    text-decoration: underline; 
+    color: white ;        /* Makes the link take the color of the surrounding text */
+    transition: 0.3s;      /* Makes the hover effect smooth */
+}
+
+/* This defines what happens when you hover over the link */
+.footer-col a:hover {
+    color: var(--accent-green); /* Changes color only when the mouse is over it */
+}
+
+
+
+
+
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+            font-size: 14px;
+        }
+
+        /* Mobile Responsive adjustment */
+        @media (max-width: 768px) {
+            .nav-links { display: none; } /* Simplified for this example */
+            .hero h1 { font-size: 2.2rem; }
+        }
